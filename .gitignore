@@ -1,0 +1,18 @@
+# 虚拟环境（勿提交，体积大且本地相关）
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 运行产物
+report*.json
+*.log
+
+# 系统/编辑器
+.DS_Store
+.idea/
+.vscode/

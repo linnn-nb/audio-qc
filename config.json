@@ -1,0 +1,39 @@
+{
+  "weights": { "音质": 0.4, "音乐性": 0.3, "场景": 0.3 },
+  "gate": {
+    "min_duration": 5.0,
+    "max_duration": 600.0,
+    "min_active_ratio": 0.05,
+    "max_clipped_ratio": 0.01
+  },
+  "quality": {
+    "lufs_ideal": -14.0,
+    "lufs_lo": -16.0,
+    "lufs_hi": -9.0,
+    "crest_min_db": 6.0,
+    "noise_floor_max_dbfs": -40.0,
+    "samplerate_min": 44100
+  },
+  "musicality": {
+    "dyn_min": 3.0,
+    "dyn_good": 8.0,
+    "contrast_min": 20.0,
+    "contrast_good": 60.0,
+    "tempo_stability_good": 0.8,
+    "onset_density_lo": 0.5,
+    "onset_density_hi": 8.0,
+    "flatness_max": 0.5,
+    "centroid_lo_hz": 500.0,
+    "centroid_hi_hz": 6000.0,
+    "stereo_width_good": 0.3
+  },
+  "scene": {
+    "ideal_lo": 10.0,
+    "ideal_hi": 300.0,
+    "bpm_tol": 5.0
+  },
+  "verdict": {
+    "pass_min": 4.0,
+    "review_min": 2.5
+  }
+}
